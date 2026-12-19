@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets
+.env
+
+# Data
+data/raw/*
+data/interim/*
+
+# Large/spatial files
+*.gpkg
+*.tif
+*.zip
+
+# OS
+.DS_Store
