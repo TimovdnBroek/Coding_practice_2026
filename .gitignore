@@ -227,7 +227,7 @@ __marimo__/
 
 # Data
 data/raw/*
-data/interim/*
+data/WIP/*
 
 # Large/spatial files
 *.gpkg
